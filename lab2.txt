@@ -1,0 +1,103 @@
+HTML AND CSS RESEARCH NOTES
+
+======================================================================
+PART 1: HTML
+
+1. In your own words, what kind of things can HTML put on a web page?
+
+ANSWER:
+In HTML we can add the title , header , img , links , tables , list
+======================================================================
+
+2. What does HTML stand for?
+
+ANSWER:
+HyperText Markup Language
+
+======================================================================
+
+3. Look up one HTML tag. Examples: h1, p, a, img.
+
+Which tag did you choose?
+
+ANSWER:
+<p>
+
+What does that tag do?
+
+ANSWER:
+We can write paragraphe between <p> tags 
+
+======================================================================
+
+4. In the HTML below, how many tags are there?
+
+<p>Hello world!</p>
+
+ANSWER:
+one tag (the <p> tag - the open<p> and the closer</p> )
+
+======================================================================
+
+5. In the HTML below, which parts are the tags, and which part is the content?
+
+<h1>Welcome to my website</h1>
+
+ANSWER:
+tags:<h1></h1>
+content:Welcome to my website
+
+======================================================================
+
+6. How does a closing tag differ from an opening tag?
+
+ANSWER:
+A closing tag contains a forward slash (/), while an opening tag does not.
+
+======================================================================
+
+7. What is the difference between a tag and an element?
+
+ANSWER:
+A tag is the code inside angle brackets, such as <p>.
+An element includes the opening tag, content, and closing tag.
+
+
+======================================================================
+
+PART 2: CSS
+
+8. In your own words, what is the main job of CSS?
+
+ANSWER:
+In CSS we can controls the appearance and style of a web page, such as colors and  fonts.
+
+======================================================================
+
+9. What does CSS stand for?
+
+ANSWER:
+Cascading Style Sheets
+
+======================================================================
+
+10. A developer can put CSS in a separate CSS file. Why might this be helpful when building a website?
+
+ANSWER:
+It keeps the code organized and makes it easier to update styles
+======================================================================
+
+PART 3: JAVASCRIPT CONNECTION
+
+11. In your own words, what can JavaScript do?
+
+ANSWER:
+JavaScript makes web pages interactive. It can respond to user actions, validate forms, create animations, and communicate with servers.
+
+======================================================================
+
+12. Are JavaScript and Java the same language?
+
+ANSWER:
+No. JavaScript and Java are different programming languages. They have similar names but are used for different purposes.
+======================================================================
